@@ -51,3 +51,4 @@ h2 { margin: 0; font-size: 1.6rem; }
   .hlc_thumb { width: 56px; height: 50px; }
   .hlc_card { gap: 12px; }
 }
+.hlc_card + .hlc_card { margin-top: 12px; }
