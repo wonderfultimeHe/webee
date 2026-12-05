@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- 姓名：何良辰 | 学号：24001010908 | 时间：2026-12-05 | 大模型：Gemini 4 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>在线客服 · 潮汐图集</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/chat.css">
+  <script defer src="js/markdown.js"></script>
+  <script defer src="js/chat.js"></script>
+</head>
+<body>
+  <header class="hlc_bar"><div class="hlc_wrap hlc_barInner">
+    <a class="hlc_brand" href="index.html"><span class="hlc_mark" aria-hidden="true">≈</span>潮汐图集</a>
+    <a class="hlc_jump" href="index.html#pages">页面导航</a>
+  </div></header>
+  <main class="hlc_chat">
+    <header>
+      <div><span>七牛云 · AI 客服</span><h1>在线客服</h1></div>
+      <div class="hlc_headerActions">
+        <button id="export" type="button" disabled>导出对话</button>
+        <button id="clear" type="button" disabled>清空对话</button>
+      </div>
+    </header>
+    <section id="messages" role="log" aria-label="客服对话" data-assistant="潮汐客服"><p id="empty">你好！需要查找页面，还是遇到了使用问题？</p></section>
+    <form method="post" action="/api/support">
+      <label for="prompt">你的问题</label>
+      <textarea id="prompt" rows="3" maxlength="4000" required placeholder="例如：在哪里查看行星图鉴？（Enter 发送，Shift+Enter 换行）"></textarea>
+      <div class="hlc_actions">
+        <span id="status" role="status"></span>
+        <div class="hlc_actionBtns">
+          <button type="button" id="cancel" hidden>停止等待</button>
+          <button type="submit" id="send">发送</button>
+        </div>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

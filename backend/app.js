@@ -6,7 +6,12 @@ const hlc_cors = require('cors');
 require('dotenv').config({ path: hlc_path.join(__dirname, '.env'), quiet: true });
 const hlc_app = hlc_express();
 hlc_app.use(hlc_cors());
+hlc_app.use('/api', require('./routes/database'));
 hlc_app.use('/api', require('./routes/status'));
+hlc_app.use('/api', require('./routes/news'));
+hlc_app.use('/api', require('./routes/gallery'));
+hlc_app.use('/api', require('./routes/chat'));
+hlc_app.use('/api', require('./routes/lab'));
 hlc_app.use('/api', (hlc_req, hlc_res) => {
   hlc_res.status(404).json({ code: 404, msg: '接口不存在', data: null });
 });
