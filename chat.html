@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- 姓名：何良辰 | 学号：24001010908 | 时间：2026-12-05 | 大模型：Gemini 4 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 聊天 · 潮汐图集</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/chat.css">
+  <script defer src="js/markdown.js"></script>
+  <script defer src="js/chat.js"></script>
+</head>
+<body>
+  <header class="hlc_bar"><div class="hlc_wrap hlc_barInner">
+    <a class="hlc_brand" href="index.html"><span class="hlc_mark" aria-hidden="true">≈</span>潮汐图集</a>
+    <a class="hlc_jump" href="index.html#pages">页面导航</a>
+  </div></header>
+  <aside aria-label="部署状态" style="padding:.6rem 1rem;text-align:center;background:#e5f5f5;color:#123d42;font:inherit">GitHub Pages 前端预览。在线问答、文件上传、评论分析与数据库功能需要启动 <a href="https://github.com/wonderfultimeHe/webee#本地运行" style="color:inherit;text-decoration:underline">项目后端</a>。</aside>
+  <main class="hlc_chat">
+    <header>
+      <div><span>硅基流动 · 流式对话</span><h1>AI 聊天</h1></div>
+      <div class="hlc_headerActions">
+        <button id="export" type="button" disabled>导出对话</button>
+        <button id="clear" type="button" disabled>清空对话</button>
+      </div>
+    </header>
+    <section id="messages" role="log" aria-label="对话记录"><p id="empty">输入第一个问题，开始对话。</p></section>
+    <form method="post" action="/api/chat">
+      <label for="prompt">你的消息</label>
+      <textarea id="prompt" rows="3" maxlength="4000" required placeholder="想聊些什么？（Enter 发送，Shift+Enter 换行）"></textarea>
+      <div class="hlc_actions">
+        <span id="status" role="status"></span>
+        <div class="hlc_actionBtns">
+          <button type="button" id="cancel" hidden>停止等待</button>
+          <button type="submit" id="send">发送</button>
+        </div>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

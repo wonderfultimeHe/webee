@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- 姓名：何良辰 | 学号：24001010908 | 时间：2026-11-19 | 大模型：GPT-6（Codex） -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数据库连接 · 潮汐图集</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/database.css">
+  <script defer src="js/database.js"></script>
+</head>
+<body>
+  <header class="hlc_bar"><div class="hlc_wrap hlc_barInner">
+    <a class="hlc_brand" href="index.html"><span class="hlc_mark" aria-hidden="true">≈</span>潮汐图集</a>
+    <a class="hlc_jump" href="index.html#pages">页面导航</a>
+  </div></header>
+  <aside aria-label="部署状态" style="padding:.6rem 1rem;text-align:center;background:#e5f5f5;color:#123d42;font:inherit">GitHub Pages 前端预览。在线问答、文件上传、评论分析与数据库功能需要启动 <a href="https://github.com/wonderfultimeHe/webee#本地运行" style="color:inherit;text-decoration:underline">项目后端</a>。</aside>
+  <main class="hlc_db">
+    <h1>数据库连接</h1>
+    <p>输入 MySQL 账号，测试连接并查看数据库版本。</p>
+    <form method="post" id="connection">
+      <label for="username">用户名</label>
+      <input id="username" autocomplete="username" required>
+      <label for="password">密码</label>
+      <input id="password" type="password" autocomplete="current-password">
+      <button type="submit">测试连接</button>
+    </form>
+    <p role="status" id="result" aria-live="polite"></p>
+  </main>
+</body>
+</html>

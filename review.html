@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- 姓名：何良辰 | 学号：24001010908 | 时间：2026-12-05 | 大模型：Gemini 4 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>评论分析 · 潮汐图集</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/lab.css">
+  <script src="js/markdown.js" defer></script>
+  <script src="js/lab.js" defer></script>
+</head>
+<body data-mode="review">
+  <header class="hlc_bar"><div class="hlc_wrap hlc_barInner">
+    <a class="hlc_brand" href="index.html"><span class="hlc_mark" aria-hidden="true">≈</span>潮汐图集</a>
+    <a class="hlc_jump" href="rag.html">知识库问答</a>
+  </div></header>
+  <aside aria-label="部署状态" style="padding:.6rem 1rem;text-align:center;background:#e5f5f5;color:#123d42;font:inherit">GitHub Pages 前端预览。在线问答、文件上传、评论分析与数据库功能需要启动 <a href="https://github.com/wonderfultimeHe/webee#本地运行" style="color:inherit;text-decoration:underline">项目后端</a>。</aside>
+  <main class="hlc_wrap hlc_lab">
+    <h1>评论分析</h1>
+    <p class="hlc_introLab">将商业评论整理为结构化 JSON（情感、置信度、评价维度、实体与人工复核建议），并进行服务端字段校验。</p>
+
+    <section class="hlc_panel">
+      <form id="ask">
+        <label for="input">评论原文</label>
+        <textarea id="input" rows="3" maxlength="4000" required placeholder="例如：月湾茶味道很好，但快递晚了两天。"></textarea>
+        <div class="hlc_line hlc_controls">
+          <label class="hlc_inlineField" for="model">模型</label>
+          <select id="model" class="hlc_modelSelect" aria-label="选择模型"></select>
+        </div>
+        <div class="hlc_line">
+          <button id="send" type="submit">分析评论</button>
+          <button id="cancel" type="button" class="hlc_secondary" hidden>停止等待</button>
+          <span role="status" id="status"></span>
+        </div>
+      </form>
+    </section>
+
+    <section id="output" class="hlc_panel" hidden>
+      <h2>分析结果</h2>
+      <div id="metaBar" class="hlc_metaBar" hidden></div>
+      <div id="answer"></div>
+      <div id="sources"></div>
+      <details id="rawJsonWrap" hidden>
+        <summary>查看原始 JSON</summary>
+        <pre id="rawJson"></pre>
+      </details>
+      <details id="evidence">
+        <summary>查看本次模型请求与响应</summary>
+        <pre id="trace"></pre>
+      </details>
+    </section>
+
+    <section class="hlc_panel">
+      <label for="history">最近记录</label>
+      <div class="hlc_line hlc_historyBar">
+        <select id="history"></select>
+        <button id="deleteHistory" type="button" class="hlc_danger" disabled>删除记录</button>
+        <button id="exportJson" type="button" class="hlc_secondary" disabled>导出 JSON</button>
+        <button id="exportMd" type="button" class="hlc_secondary" disabled>导出 Markdown</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

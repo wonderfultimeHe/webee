@@ -1,0 +1,11 @@
+/* 姓名：何良辰 | 学号：24001010908 | 时间：2026-11-19 | 大模型：GPT-6（Codex） */
+.hlc_gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; }
+.hlc_gallery li { background: white; border: 1px solid #cbd9d9; border-radius: 12px; overflow: hidden; }
+.hlc_gallery figure { margin: 0; height: 100%; display: flex; flex-direction: column; }
+.hlc_galleryMedia { aspect-ratio: 5 / 3; background: #c4d5d8; }
+.hlc_galleryMedia img:not([hidden]) { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
+.hlc_group { margin-bottom: .35rem; color: #256e70; font-size: .875rem; }
+.hlc_gallery figcaption { padding: 1.25rem; display: flex; flex-direction: column; flex: 1; }
+.hlc_gallery p { margin: .45rem 0 1rem; line-height: 1.75; color: #3e5861; }
+.hlc_gallery a { margin-top: auto; width: fit-content; color: #166768; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 620px) { .hlc_gallery { grid-template-columns: 1fr; } }

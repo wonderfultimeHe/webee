@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- 姓名：何良辰 | 学号：24001010908 | 时间：2026-11-19 | 大模型：GPT-6（Codex） -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>行星图鉴 · 潮汐图集</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/news.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  <script defer src="js/gallery.js"></script>
+</head>
+<body>
+  <header class="hlc_bar"><div class="hlc_wrap hlc_barInner">
+    <a class="hlc_brand" href="index.html"><span class="hlc_mark" aria-hidden="true">≈</span>潮汐图集</a>
+    <a class="hlc_jump" href="index.html#pages">页面导航</a>
+  </div></header>
+  <aside aria-label="部署状态" style="padding:.6rem 1rem;text-align:center;background:#e5f5f5;color:#123d42;font:inherit">GitHub Pages 前端预览。在线问答、文件上传、评论分析与数据库功能需要启动 <a href="https://github.com/wonderfultimeHe/webee#本地运行" style="color:inherit;text-decoration:underline">项目后端</a>。</aside>
+  <main class="hlc_wrap hlc_news">
+    <header class="hlc_newsHead">
+      <h1>行星图鉴</h1>
+      <div class="hlc_endpoint"><span>后端接口</span><a id="endpoint" href="/api/gallery">GET /api/gallery</a></div>
+    </header>
+    <p id="status" role="status">正在读取图文列表…</p>
+    <ol class="hlc_gallery" id="gallery" aria-label="行星图文列表"></ol>
+    <details id="response" hidden>
+      <summary>查看接口返回的 JSON 数据</summary>
+      <pre id="json"></pre>
+    </details>
+  </main>
+  <template id="card"><li><figure>
+    <div class="hlc_galleryMedia"><img hidden width="450" height="270" alt=""></div>
+    <figcaption><span class="hlc_group"></span><h2></h2><p></p><a hidden>图文来源</a></figcaption>
+  </figure></li></template>
+</body>
+</html>
